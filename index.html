@@ -1,147 +1,443 @@
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
+
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>آرایشی مایا</title>
 
 <style>
+
+*{
+    box-sizing:border-box;
+}
+
 body{
     margin:0;
-    font-family:Tahoma,Arial,sans-serif;
+    font-family:Tahoma, Arial, sans-serif;
     background:#fff7fb;
     color:#3d2938;
 }
+
+/* هدر */
+
 header{
     background:linear-gradient(135deg,#7b2d68,#d94f91);
     color:white;
     text-align:center;
-    padding:35px 15px;
+    padding:40px 15px;
     border-radius:0 0 30px 30px;
 }
-header h1{margin:0;font-size:30px}
-header p{margin:12px 0}
+
+header h1{
+    margin:0;
+    font-size:32px;
+}
+
+header p{
+    margin:12px 0 22px;
+    font-size:16px;
+}
+
 .instagram{
     display:inline-block;
     background:white;
     color:#a72d72;
-    padding:10px 20px;
+    padding:11px 22px;
     border-radius:25px;
     text-decoration:none;
     font-weight:bold;
 }
+
+/* بخش اصلی */
+
 .container{
-    max-width:1000px;
+    max-width:1100px;
     margin:auto;
-    padding:25px 15px;
+    padding:30px 15px;
 }
-.title{text-align:center;margin-bottom:25px}
+
+.title{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.title h2{
+    color:#7b2d68;
+    font-size:25px;
+}
+
+.title p{
+    color:#765d6d;
+}
+
+/* محصولات */
+
 .products{
     display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
-    gap:20px;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:22px;
 }
+
+/* کارت */
+
 .card{
     background:white;
     border-radius:20px;
     overflow:hidden;
     box-shadow:0 5px 20px #00000018;
+    transition:0.3s;
 }
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+/* عکس */
+
 .photo{
+    width:100%;
     height:300px;
     background:#f5e9f0;
     display:flex;
     align-items:center;
     justify-content:center;
-    color:#97758d;
+    overflow:hidden;
 }
-.card-content{padding:18px}
+
+.photo img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+}
+
+.no-image{
+    color:#97758d;
+    font-size:17px;
+}
+
+/* محتوای کارت */
+
+.card-content{
+    padding:18px;
+}
+
 .card h2{
     color:#7b2d68;
     font-size:19px;
+    margin:0 0 12px;
 }
+
 .description{
     line-height:2;
     font-size:14px;
     color:#665766;
+    min-height:55px;
 }
+
+/* قیمت */
+
 .price{
     background:#fff0f7;
     color:#b52d78;
     padding:12px;
     border-radius:12px;
     text-align:center;
-    font-size:20px;
+    font-size:19px;
     font-weight:bold;
     margin-top:15px;
 }
+
+/* فوتر */
+
 footer{
     text-align:center;
     background:#4b2945;
     color:white;
-    padding:25px;
-    margin-top:30px;
+    padding:28px 15px;
+    margin-top:40px;
 }
+
+footer p{
+    margin:8px;
+}
+
+/* موبایل */
+
+@media(max-width:600px){
+
+    header h1{
+        font-size:26px;
+    }
+
+    .photo{
+        height:270px;
+    }
+
+    .products{
+        grid-template-columns:1fr;
+    }
+
+}
+
 </style>
+
 </head>
+
 
 <body>
 
-<header>
-<h1>🌸 آرایشی مایا 🌸</h1>
-<p>کاتالوگ محصولات آرایشی و بهداشتی</p>
 
-<a class="instagram"
+<!-- هدر سایت -->
+
+<header>
+
+<h1>🌸 آرایشی مایا 🌸</h1>
+
+<p>
+کاتالوگ محصولات آرایشی و بهداشتی
+</p>
+
+<a
+class="instagram"
 href="https://instagram.com/arayeshi__mayaa"
-target="_blank">
+target="_blank"
+rel="noopener">
 📷 پیج اینستاگرام ما
 </a>
+
 </header>
+
+
+
+<!-- محصولات -->
 
 <div class="container">
 
 <div class="title">
+
 <h2>محصولات ما</h2>
-<p>محصولات آرایشی و بهداشتی با قیمت روز</p>
+
+<p>
+محصولات آرایشی و بهداشتی با قیمت روز
+</p>
+
 </div>
+
 
 <div class="products">
 
-<div class="کارت">
-    <div class="عکس">
-        <img src="file_000000002128724696814d3516c75729.png" alt="تونر ۳۶۰">
-    </div>
-    <div class="محتوای کارت">
-        <h2>تونر ۳۶۰</h2>
-        <div class="توضیحات">
-            تونر و اسنس غنی شده برای شادابی و آبرسانی پوست.
-        </div>
-        <div class="قیمت">۴۶۰,۰۰۰ تومان</div>
-    </div>
-</div>
-</div>
+
+
+<!-- محصول شماره ۱ -->
 
 <div class="card">
-<div class="photo">عکس ضدآفتاب</div>
+
+<div class="photo">
+
+<img
+src="file_000000002128724696814d3516c75729.png"
+alt="تونر ۳۶۰">
+
+</div>
+
 <div class="card-content">
+
+<h2>تونر ۳۶۰</h2>
+
+<div class="description">
+
+تونر و اسنس غنی شده برای شادابی و آبرسانی پوست.
+
+</div>
+
+<div class="price">
+
+۴۶۰,۰۰۰ تومان
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<!-- محصول شماره ۲ -->
+
+<div class="card">
+
+<div class="photo">
+
+<div class="no-image">
+عکس محصول
+</div>
+
+<!--
+بعداً اسم فایل عکس دوم را اینجا قرار می‌دهیم:
+
+<img src="نام-فایل-عکس-دوم.png" alt="ضدآفتاب کره‌ای سلرانیکو">
+-->
+
+</div>
+
+<div class="card-content">
+
 <h2>ضدآفتاب کره‌ای سلرانیکو</h2>
+
 <div class="description">
+
 ضدآفتاب کره‌ای با SPF50+ و محافظت در برابر اشعه‌های مضر خورشید.
-</div>
-<div class="price">۱,۶۰۰,۰۰۰ تومان</div>
-</div>
+
 </div>
 
+<div class="price">
+
+۱,۶۰۰,۰۰۰ تومان
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<!-- محصول شماره ۳ -->
+
 <div class="card">
-<div class="photo">عکس کرم پودر</div>
+
+<div class="photo">
+
+<div class="no-image">
+عکس محصول
+</div>
+
+<!--
+بعداً اسم فایل عکس سوم را اینجا قرار می‌دهیم.
+-->
+
+</div>
+
 <div class="card-content">
+
 <h2>کرم پودر ژولیوس</h2>
+
 <div class="description">
+
 کرم پودر با پوشش مناسب، ماندگاری بالا و جلوه طبیعی.
-</div>
-<div class="price">۵۸۰,۰۰۰ تومان</div>
-</div>
+
 </div>
 
+<div class="price">
+
+۵۸۰,۰۰۰ تومان
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<!-- محصول شماره ۴ -->
+
 <div class="card">
-<div class="photo">عکس اسپ
+
+<div class="photo">
+
+<div class="no-image">
+عکس محصول
+</div>
+
+<!--
+بعداً اسم فایل عکس چهارم را اینجا قرار می‌دهیم.
+-->
+
+</div>
+
+<div class="card-content">
+
+<h2>محصول آرایشی شماره ۴</h2>
+
+<div class="description">
+
+محصول با کیفیت آرایشی و بهداشتی برای زیبایی و مراقبت از پوست.
+
+</div>
+
+<div class="price">
+
+قیمت به‌زودی
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<!-- محصول شماره ۵ -->
+
+<div class="card">
+
+<div class="photo">
+
+<div class="no-image">
+عکس محصول
+</div>
+
+<!--
+بعداً اسم فایل عکس پنجم را اینجا قرار می‌دهیم.
+-->
+
+</div>
+
+<div class="card-content">
+
+<h2>محصول آرایشی شماره ۵</h2>
+
+<div class="description">
+
+محصول با کیفیت آرایشی و بهداشتی مناسب استفاده روزانه.
+
+</div>
+
+<div class="price">
+
+قیمت به‌زودی
+
+</div>
+
+</div>
+
+</div>
+
+
+
+</div>
+
+</div>
+
+
+
+<!-- پایین سایت -->
+
+<footer>
+
+<p>🌸 آرایشی مایا 🌸</p>
+
+<p>
+برای سفارش و اطلاعات بیشتر از طریق اینستاگرام با ما در ارتباط باشید.
+</p>
+
+</footer>
+
+
+</body>
+
+</html>
