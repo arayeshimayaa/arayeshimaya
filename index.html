@@ -20,7 +20,7 @@ body{
     color:#3d2938;
 }
 
-/* هدر */
+/* Header */
 
 header{
     background:linear-gradient(135deg,#7b2d68,#d94f91);
@@ -50,7 +50,7 @@ header p{
     font-weight:bold;
 }
 
-/* بخش اصلی */
+/* Container */
 
 .container{
     max-width:1100px;
@@ -72,7 +72,7 @@ header p{
     color:#765d6d;
 }
 
-/* محصولات */
+/* Products */
 
 .products{
     display:grid;
@@ -80,7 +80,7 @@ header p{
     gap:22px;
 }
 
-/* کارت */
+/* Card */
 
 .card{
     background:white;
@@ -94,7 +94,7 @@ header p{
     transform:translateY(-5px);
 }
 
-/* عکس */
+/* Product Image */
 
 .photo{
     width:100%;
@@ -113,12 +113,7 @@ header p{
     display:block;
 }
 
-.no-image{
-    color:#97758d;
-    font-size:17px;
-}
-
-/* محتوای کارت */
+/* Content */
 
 .card-content{
     padding:18px;
@@ -137,7 +132,7 @@ header p{
     min-height:55px;
 }
 
-/* قیمت */
+/* Price */
 
 .price{
     background:#fff0f7;
@@ -150,7 +145,7 @@ header p{
     margin-top:15px;
 }
 
-/* فوتر */
+/* Footer */
 
 footer{
     text-align:center;
@@ -164,7 +159,7 @@ footer p{
     margin:8px;
 }
 
-/* موبایل */
+/* Mobile */
 
 @media(max-width:600px){
 
@@ -190,7 +185,7 @@ footer p{
 <body>
 
 
-<!-- هدر سایت -->
+<!-- Header -->
 
 <header>
 
@@ -211,8 +206,7 @@ rel="noopener">
 </header>
 
 
-
-<!-- محصولات -->
+<!-- Products -->
 
 <div class="container">
 
@@ -230,15 +224,14 @@ rel="noopener">
 <div class="products">
 
 
-
-<!-- محصول شماره ۱ -->
+<!-- 1 - Toner -->
 
 <div class="card">
 
 <div class="photo">
 
 <img
-src="file_000000002128724696814d3516c75729.png"
+src="file_000000007804720aad233dab76eeb9a1.png"
 alt="تونر ۳۶۰">
 
 </div>
@@ -248,15 +241,11 @@ alt="تونر ۳۶۰">
 <h2>تونر ۳۶۰</h2>
 
 <div class="description">
-
 تونر و اسنس غنی شده برای شادابی و آبرسانی پوست.
-
 </div>
 
 <div class="price">
-
 ۴۶۰,۰۰۰ تومان
-
 </div>
 
 </div>
@@ -264,22 +253,15 @@ alt="تونر ۳۶۰">
 </div>
 
 
-
-<!-- محصول شماره ۲ -->
+<!-- 2 - Sunscreen -->
 
 <div class="card">
 
 <div class="photo">
 
-<div class="no-image">
-عکس محصول
-</div>
-
-<!--
-بعداً اسم فایل عکس دوم را اینجا قرار می‌دهیم:
-
-<img src="نام-فایل-عکس-دوم.png" alt="ضدآفتاب کره‌ای سلرانیکو">
--->
+<img
+src="file_0000000082cc71f4acb4fad549acabf3.png"
+alt="ضدآفتاب کره‌ای سلرانیکو">
 
 </div>
 
@@ -288,15 +270,11 @@ alt="تونر ۳۶۰">
 <h2>ضدآفتاب کره‌ای سلرانیکو</h2>
 
 <div class="description">
-
 ضدآفتاب کره‌ای با SPF50+ و محافظت در برابر اشعه‌های مضر خورشید.
-
 </div>
 
 <div class="price">
-
 ۱,۶۰۰,۰۰۰ تومان
-
 </div>
 
 </div>
@@ -304,20 +282,44 @@ alt="تونر ۳۶۰">
 </div>
 
 
-
-<!-- محصول شماره ۳ -->
+<!-- 3 - Sunscreen Spray -->
 
 <div class="card">
 
 <div class="photo">
 
-<div class="no-image">
-عکس محصول
+<img
+src="file_000000009fb471f486584221e98acca2.png"
+alt="اسپری ضدآفتاب">
+
 </div>
 
-<!--
-بعداً اسم فایل عکس سوم را اینجا قرار می‌دهیم.
--->
+<div class="card-content">
+
+<h2>اسپری ضدآفتاب</h2>
+
+<div class="description">
+اسپری ضدآفتاب مناسب استفاده روزانه با محافظت در برابر اشعه‌های مضر خورشید.
+</div>
+
+<div class="price">
+قیمت به‌زودی
+</div>
+
+</div>
+
+</div>
+
+
+<!-- 4 - Foundation -->
+
+<div class="card">
+
+<div class="photo">
+
+<img
+src="file_000000002128724696814d3516c75729.png"
+alt="کرم پودر ژولیوس">
 
 </div>
 
@@ -326,15 +328,11 @@ alt="تونر ۳۶۰">
 <h2>کرم پودر ژولیوس</h2>
 
 <div class="description">
-
 کرم پودر با پوشش مناسب، ماندگاری بالا و جلوه طبیعی.
-
 </div>
 
 <div class="price">
-
 ۵۸۰,۰۰۰ تومان
-
 </div>
 
 </div>
@@ -342,37 +340,28 @@ alt="تونر ۳۶۰">
 </div>
 
 
-
-<!-- محصول شماره ۴ -->
+<!-- 5 - Mascara -->
 
 <div class="card">
 
 <div class="photo">
 
-<div class="no-image">
-عکس محصول
-</div>
-
-<!--
-بعداً اسم فایل عکس چهارم را اینجا قرار می‌دهیم.
--->
+<img
+src="file_00000000c1247246b6c84f1601c0a844.png"
+alt="ریمل ژولیوس">
 
 </div>
 
 <div class="card-content">
 
-<h2>محصول آرایشی شماره ۴</h2>
+<h2>ریمل ژولیوس</h2>
 
 <div class="description">
-
-محصول با کیفیت آرایشی و بهداشتی برای زیبایی و مراقبت از پوست.
-
+ریمل ژولیوس برای حالت‌دهی و زیبایی بیشتر مژه‌ها با جلوه‌ای جذاب.
 </div>
 
 <div class="price">
-
 قیمت به‌زودی
-
 </div>
 
 </div>
@@ -380,52 +369,12 @@ alt="تونر ۳۶۰">
 </div>
 
 
-
-<!-- محصول شماره ۵ -->
-
-<div class="card">
-
-<div class="photo">
-
-<div class="no-image">
-عکس محصول
-</div>
-
-<!--
-بعداً اسم فایل عکس پنجم را اینجا قرار می‌دهیم.
--->
-
-</div>
-
-<div class="card-content">
-
-<h2>محصول آرایشی شماره ۵</h2>
-
-<div class="description">
-
-محصول با کیفیت آرایشی و بهداشتی مناسب استفاده روزانه.
-
-</div>
-
-<div class="price">
-
-قیمت به‌زودی
-
-</div>
-
 </div>
 
 </div>
 
 
-
-</div>
-
-</div>
-
-
-
-<!-- پایین سایت -->
+<!-- Footer -->
 
 <footer>
 
